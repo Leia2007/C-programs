@@ -6,7 +6,7 @@ int main() {
     int c = 0;
 
     printf("Enter a sentence: ");
-    fgets(str, sizeof(str), stdin);
+    fgets(str, 200, stdin);
 
     printf("Enter the character to count in lowercase: ");
     scanf("%c", &ch);
