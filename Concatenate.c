@@ -20,7 +20,7 @@ int main()
             break;
         str3[i+j] = str2[j];
     }
-    str3[i+j] = '\0';
+    str3[i+j] ='\0';
     printf("Concatenated string: %s", str3);
     return 0;
 }
