@@ -1,4 +1,3 @@
-//Copies string from one to another without using strcpy()
 #include <stdio.h>
 int main()
 {
