@@ -1,3 +1,4 @@
+//Concatenates two strings to a third a string without using strcat()
 #include <stdio.h>
 int main()
 {
