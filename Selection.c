@@ -9,13 +9,7 @@ int main()
     printf("Enter array elements: ");
     for(i = 0; i < n; i++)
         scanf("%d", &a[i]);
-    
-    printf("Sorted array: ");
-    for(i = 0; i < n; i++)
-        printf("%d ", a[i]);
-    printf("Enter element to search: ");
-    scanf("%d", &key);
-    for(i = 0; i < n - 1; i++)
+    for(i = 0; i < n - 1; i++)//Selection Sort
     {
         min = i;
 
@@ -29,10 +23,15 @@ int main()
         a[i] = a[min];
         a[min] = t;
     }
+    printf("Sorted array: ");
+    for(i = 0; i < n; i++)
+        printf("%d ", a[i]);
+    printf("\n");
+    printf("Enter element to search: ");
+    scanf("%d", &key);
     low = 0;
     high = n - 1;
-
-    while(low <= high)
+    while(low <= high)//Binary Search
     {
         mid = (low + high) / 2;
 
